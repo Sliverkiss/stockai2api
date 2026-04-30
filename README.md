@@ -68,7 +68,7 @@
 
 ```bash
 git clone https://github.com/sliverkiss/stockai2api.git
-cd stockai2api-go
+cd stockai2api
 ```
 
 ### 2. 配置环境变量
